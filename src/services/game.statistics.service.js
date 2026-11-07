@@ -89,9 +89,9 @@ export default {
     }
     return body;
   },
-  async searchUsers() {
+  async searchUsers(query) {
     let response = await fetch(
-      `/api/v1/game/admin/search?query=${query}`,
+      `/api/v1/game/admin/search?query=${encodeURIComponent(query)}`,
       {
         method: "get",
         headers: {
