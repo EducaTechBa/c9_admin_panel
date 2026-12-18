@@ -27,10 +27,11 @@
 import Leaderboard from "@/components/game/statistics/Leaderboard";
 import GeneralStatistics from "@/components/game/statistics/GeneralStatistics";
 import GameBuilder from "@/components/game/Builder";
+import Export from "@/components/game/Export";
  
 export default {
   name: "Game",
-  components: { GameBuilder, GeneralStatistics, Leaderboard },
+  components: { Export, GameBuilder, GeneralStatistics, Leaderboard },
   data() {
     return {
       isAdmin: false,

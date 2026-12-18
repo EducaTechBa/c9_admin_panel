@@ -13,7 +13,8 @@ export default {
   name: "Export",
   data() {
     return {
-      results: ""
+      results: "",
+      isProcessing: false
     };
   },
   methods: {
